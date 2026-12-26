@@ -1,0 +1,16 @@
+OSTYPE='darwin27.0.0'
+BASH_VERSION='GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin27.0.0)
+Copyright (C) 2025 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+
+This is free software; you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.'
+SH_VERSION='GNU bash, version 3.2.57(1)-release (arm64-apple-darwin26)
+Copyright (C) 2007 Free Software Foundation, Inc.'
+GIT_VERSION='git version 2.54.0 (Apple Git-157)'
+PYTHON3_VERSION='Python 3.14.6'
+PYTHON_VERSION='Python 3.14.6'
+PY_VERSION='gen-debug.sh: line 13: py: command not found'
+JAVA_VERSION='openjdk version "25.0.1" 2025-10-21
+OpenJDK Runtime Environment (build 25.0.1+8-27)
+OpenJDK 64-Bit Server VM (build 25.0.1+8-27, mixed mode, sharing)'
